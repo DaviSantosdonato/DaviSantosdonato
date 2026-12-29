@@ -15,8 +15,4 @@ Hospedagem de servidores de Minecraft por assinatura. Em produção.
 - [**Open Build**](https://github.com/DaviSantosdonato/Open-Build): como se constrói no Open World: padrão de qualidade e identidade visual.
 - [**Open Website**](https://github.com/DaviSantosdonato/Open-Website): o site do Open World.
 
-## Outros
-
-- [**Openvoxa**](https://github.com/DaviSantosdonato/Openvoxa): cliente de Minecraft de código aberto.
-
 `Next.js` `TypeScript` `PostgreSQL` `Docker` `Rust`
