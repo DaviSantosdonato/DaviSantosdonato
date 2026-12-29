@@ -1,6 +1,6 @@
 # Davi Santos Donato
 
-Construo a **Voxa** e o **Open World**. Qualidade extrema em tudo que faço.
+Proprietário da **Voxa** e do **Open World**. Qualidade extrema em tudo que faço.
 
 ## Projetos
 
